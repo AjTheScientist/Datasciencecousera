@@ -1,1 +1,1 @@
-## This is a amrkdown file
+## This is a markdown file
